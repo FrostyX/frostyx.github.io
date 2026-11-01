@@ -83,7 +83,7 @@ To clarify, I think that using language specific package managers to install
 project-local dependencies for development purposes is perfectly fine.
 
 
-## Why not Apt, Pacman, or Portage
+## Why not Apt, Pacman, or Portage?
 
 We could probably compare all the common GNU/Linux package formats and
 distribution package managers, but this is actually not an argument I am trying
@@ -94,7 +94,7 @@ package format or package manager), the arguments I made in this entire article
 should still stand.
 
 
-## Why not Flatpaks, Snaps, AppImages
+## Why not Flatpaks, Snaps, AppImages?
 
 Even though there are hundreds of GNU/Linux distributions, fortunatelly we only
 have a handful of traditional package formats (`.rpm`, `.deb`, `PKGBUILD`,
@@ -111,6 +111,52 @@ obviously a lot of duplicated effort. That's why a universal application
 format that works accros distribtuions is so appealing. Of course, we couldn't
 agree on one universal format and invented three of them - Flatpaks, Snaps, and
 AppImages.
+
+Flatpaks are often maintained by the developers of the application
+themselves. This fact is verified and signalized with a badge. They are
+published on Flathub, which is a distribution agnostic repository. The
+applications run in a sandboxed environment, which improves security. The
+problem is, while Flatpak works great for desktop applications, it is not well
+suited for command-line tools (it's possible, e.g. NeoVim, but not a common
+use-case) and other kinds of software. This may sound insignificant but I'd
+argue it really isn't. You still need GRUB, Linux kernel, systemd, D-Bus,
+Polkit, display server, login manager, window manager, coreutils, etc, and you
+need RPM packages to install them.
+
+Snaps don't have this limitation. The entire system can be built from scratch
+using just Snaps (e.g. Ubuntu Core). That sounds awesome but Snaps completely
+screwed the pooch elsewhere. While many Flatpaks are available on Flathub,
+anyone can host their own repository and users can enable as many repositories
+in their system as they want. This is the same concept the traditional package
+managers were built on. Snaps, on the other hand, have no concept of
+repositories. There is only one - snapcraft.io, which is hosted by Cannonical
+using proprietary backend code.
+
+We had Flatpaks with support for decentralized repositories, Snaps limitted to
+just one repository, so AppImages went - "Repositories? What do you mean
+repositories?" - there are none. You need to search for the applications using
+Google and download from random websites, aka the Windows XP approach. How do
+you know if you can trust them? You don't. Also, no package manager means no
+standard way of doing updates - every application is responsible for updating
+itself. No package manager also means no dependencies between AppImages. The
+only way this can be achieved is by bundling dependencies into the AppImages
+themselves, which is a security nightmare. On a traditional system
+(e.g. Fedora), you have exactly one `libcurl.so` file available in a shared
+system directory. Applications that need it, load it from the shared
+directory. The library is provided by the `libcurl-devel` package, so whenever
+there is a (security) update, we can update it just once to affect the whole
+system. Since AppImages bundle the libraries, you'll end up with dozens of
+`libcurl.so` copies on your system, and since applications are responsible for
+updating themselves, all the `libcurl.so` copies will have different
+versions. Of course, this is not a specific issue with `libcurl.so`. On every
+traditional system, there are hundreds of libraries just like it. Flatpaks and
+Snaps suffer from this bundling problem as well but at least have concepts like
+shared runtimes and updates can be done on-demand.
+
+
+## Why not immutable distributions?
+
+Maybe? Maybe merge with NixOS and Guix?
 
 
 ## Why not Distrobox, Toolbox, or Dev Containers?
