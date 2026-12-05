@@ -25,7 +25,12 @@ a review for the proposed changes to your package.
 [Packit][packit] will see this comment, run `fedora-review` in
 [Testing Farm][testing-farm], and report the problems back to you.
 
-TODO Screenshot of the DistGit CI section to see the green fedora-review check
+<div class="text-center img-row row">
+  <a href="/files/img/fedora-review-ci.png"
+     title="">
+    <img src="/files/img/fedora-review-ci.png">
+  </a>
+</div>
 
 I am aware some packages have unique needs or exceptions. In such
 cases, [you can provide a custom fedora-review configuration file][configuration]
