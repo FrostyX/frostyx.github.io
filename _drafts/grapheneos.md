@@ -17,32 +17,33 @@ Android and I should just buy a new phone again? Fuck you.
 
 ## Motivation
 
-As of today, I exclusively run [GrapheneOS][grapheneos] on my phone, and I want
-to share my experience so far. But first, I think it is important to explain why
-I switched, because that will be a major factor in whether you can relate to my
-situation or not.
+Since last week, I have been exclusively running [GrapheneOS][grapheneos] on my
+phone, and I want to share my experience with it so far. But first, I think it
+is important to explain why I switched, because that will be a major factor in
+whether you can relate to my situation or not.
 
 I am not a hacker, spy, or any kind of person of interest. It's heresy to say
-this, but I don't really care about the [security hardening][hardening],
+this, but I don't really care about [security hardening][hardening],
 [sandboxing][sandboxing], [automatic reboots][auto-reboot],
 [duress PIN][duress-pin], or the sentiment that GrapheneOS is probably the only
 mobile phone OS that government agencies can't hack. It's all cool, but not the
-reason why I switched. The only thing I really want is having a say in what
+reason why I switched. The only thing I really want is to have a say in what
 software is running on my device.
 
 When I bought my [Pixel 8a][pixel-8a] two years ago, its UX was amazing,
 applications launched immediatelly, the UI was smooth, battery life was great,
-and in general, I could rely on my phone. But with every _"System update
-available"_, _"See what’s new"_, and _"Discover new features"_ notification,
-the system got progressively worse and worse, while amazingly, not a single
-useful feature was added. Good job, Google. The current state of affairs is that
-everything stutters (including the on-screen keyboard, for example),
-applications are unresponsive, the system randomly freezes for 10+ seconds,
-etc. And the most egregious of them all - I need to travel everywhere with a
-power bank because at random times, the phone starts burning in my pocket and
-drains the full battery in an hour (while, of course, the app switcher doesn't
-show any running application that I could terminate). I suspect some _amazingly
-useful_ [AI feature][pixel-ai-features] running in the background.
+and in general, I could safely rely on my phone. But with every _"System update
+available"_, _"See what’s new"_, and _"Discover new features"_ notification, the
+system got progressively worse and worse, while amazingly, not a single useful
+feature was added. Good job, Google. The state of affairs just before I
+switched was that everything stuttered (including the on-screen keyboard, for
+example), applications were unresponsive, the system would randomly freeze for
+10+ seconds, etc. And the most egregious of them all - I needed to travel
+everywhere with a power bank because at random times, the phone started burning
+in my pocket and drained the full battery in an hour (while, of course, the app
+switcher didn't show any running application that I could terminate). I suspect
+some _amazingly useful_ [AI feature][pixel-ai-features] running in the
+background.
 
 I would love to run Linux on my phone, but unfortunately, it's far from being a
 reliable alternative. Hence, [GrapheneOS][grapheneos].
@@ -71,7 +72,28 @@ worse hardware, the phone was more responsive and nicer to use than my primary
 
 ## Installation
 
-TODO the installation process
+I am not a phone nerd. I don't like to tinker with my phone, I don't want to
+experiment with it, and I don't want to push the limits of what is possible. I
+just want to use it. Back in the day, I had to install a custom ROM on my
+beloved [HTC Desire Z][htc] out of necessity, and I am still traumatized by
+the fear of bricking it. From what I remember, the installation process was much
+more sketchy in 2012 than it is today. Saying it's easy now would be a big
+understatement.
+
+I intentionally don't want to describe the full installation instructions
+here. But basically, you connect the phone via USB, go to the official
+[Web installer][web-installer] page, and click buttons like "Unlock bootloader",
+"Download release", "Flash release", and "Lock bootloader". The whole process
+takes 5 minutes, and then you are done.
+
+Let me just note that the website didn't work for me in the [Zen browser][zen]
+because  apparently it doesn't support WebUSB. This was easily workarounded by
+using Chromium.
+
+When doing my dry-run installation on [Pixel 4a][pixel-4a], I had to
+follow the [CLI install guide][cli-install] because the device is end-of-life,
+so I needed to manually find the latest GrapheneOS image that still supported
+it.
 
 
 ## What works
@@ -86,10 +108,10 @@ Sadly, when it comes to alternative operating systems for mobile phones,
 [making a phone call is not a given][volte]. I am happy to report that
 everything works fine on GrapheneOS.
 
-- [Phone calls?][phone]
-- [SMS?][sms]
 - [Camera][camera]
-- Biometrics?
+- [Phone calls][phone]
+- [SMS][sms]
+- Biometrics
 
 
 ### Google
@@ -98,34 +120,48 @@ I would like to de-Google my life eventually, but this was not a priority, and I
 am successfully using these.
 
 - [Google Play Store][play-store]
-- [Google Calendar][google-calendar]
-- [Google Maps][google-maps]
 - [Google Authenticator][google-auth]
+- [Google Calendar][google-calendar]
+- [Google Photos][google-photos]
+- [Google Maps][google-maps]
 - [Gmail][gmail]
 
 
-### Everything else
+### Czech
 
 According to online discussions, banking software is a blocker for many
 people, so make sure to research your exact situation. I live in the Czech
 Republic and bank with Česká spořitelna, which seems to work perfectly.
 
-- [Netflix][netflix]
-- [Spotify][spotify]
-- [Jellyfin?][jellyfin]
-- [Reddit][reddit]
-- [Instagram][instagram]
-- [Mastodon][mastodon]
 - [George][george]
-- [Beeper][beeper]
-- [WhatsApp?][whatsapp]
-- [Telegram][telegram]
+- [IDOS][idos] - Can't be installed via Google Play Store,
+  use [Aurora Store][aurora-store] instead
 - [Mapy.cz][mapy]
+- [Foodora][foodora]
+- I didn't test [eDoklady][edoklady] yet
+
+
+### Everything else
+
+- [Airbnb][airbnb]
+- [Beeper][beeper]
 - [Bitwarden][bitwarden]
-- [NextCloud?][nextcloud]
-- [ChatGPT?][chatgpt]
-- [Tailscale][tailscale]
+- [ChatGPT][chatgpt]
 - [Ente Auth][ente]
+- [GitHub][github]
+- [Hue][hue]
+- [Instagram][instagram]
+- [Jellyfin][jellyfin]
+- [Marshall Bluetooth][marshall]
+- [Mastodon][mastodon]
+- [Netflix][netflix]
+- [NextCloud][nextcloud]
+- [Reddit][reddit]
+- [Spotify][spotify]
+- [Tailscale][tailscale]
+- [Telegram][telegram]
+- [UGREEN NAS][ugreen-nas]
+- [WhatsApp][whatsapp]
 
 This is close to being an exhaustive list of all the applications that I use on
 my phone.
@@ -142,30 +178,28 @@ Google [blocks][google-wallet-issue] its [Wallet][google-wallet] application for
 all operating systems that are not certified (read
 [don't have a contractual agreement with Google][google-certified]).
 
-Currently the only real alternative is [Curve Pay][curve]. It works fine, which
+Currently, the only real alternative is [Curve Pay][curve]. It works fine, which
 I am grateful for, but inexplicably, I don't like it that much and am keeping an
 eye out for [Walt][walt].
 
+According to online discussions, NFC payments seem to work for some people, but
+they don't work for me. My card is in [Curve Pay][curve], I can double-press the
+power button to open the wallet, but when touching it against a terminal, it
+does nothing. I am still not sure if this is a mistake on my side, a missing
+feature in GrapheneOS, or a regional problem (Czech Republic with a VISA from
+Česká spořitelna).
 
-My original understanding was that not only does [Google Wallet][google-wallet]
-not work, but also that NFC payments in general don't work either. This turns
-out not to be true, or at least not in the Czech Republic. It is possible that
-Curve blocks the tap-to-pay functionality for regions outside the EU, but it
-seems to work fine here.
-
-Either way, I jumped the gun and ordered [a TAPSTER ring][ring] to pay without
-needing my phone (or the actual VISA card).
-
-TODO experience
-
-If Curve NFC payments don't work for you, this or [Garmin Pay][garmin-pay] is a
-reasonable workaround.
+Either way, I worked around this limitation by ordering a [TAPSTER ring][ring] to
+pay without needing my phone at all (or without the actual VISA card). It works
+perfectly, except for the fact that I am too stupid to measure my fingers
+properly. Another alternative may be [Garmin Pay][garmin-pay] if you like
+wearing watches.
 
 
 ### Strava
 
 [Strava][strava] deliberately [bans GrapheneOS][strava-ban]. Unless
-this changes, there is a zero chance it will work, so don't get your hopes
+this changes, there is zero chance it will work, so don't get your hopes
 up. There are open-source alternatives to Strava like [OpenTracks][opentracks]
 or [FitoTrack][fitotrack], so you can either switch to them or have a second
 device just for Strava.
@@ -184,7 +218,7 @@ A blog post
 Czech) from [Jiří Eischmann][jiri-eischmann] and the
 [GrapheneOS Install Guide - Google Pixel - De-Google that device!][youtube-install]
 from [Filthy Casual Tech][filthy-casual] were instrumental for me. Thank you
-both so much for giving me enough courage to do this.
+both so much for giving me enough courage to switch.
 
 
 
@@ -209,9 +243,9 @@ both so much for giving me enough courage to do this.
 [george]: https://play.google.com/store/apps/details?id=cz.csas.georgego
 [bitwarden]: https://play.google.com/store/apps/details?id=com.x8bit.bitwarden
 [jellyfin]: https://play.google.com/store/apps/details?id=org.jellyfin.mobile
-[camera]: https://play.google.com/store/apps/details?id=app.grapheneos.camera.play
-[phone]: https://github.com/GrapheneOS/platform_packages_apps_Dialer
-[sms]: https://github.com/GrapheneOS/Messaging
+[camera]: https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera
+[phone]: https://play.google.com/store/apps/details?id=com.google.android.dialer
+[sms]: https://play.google.com/store/apps/details?id=com.google.android.apps.messaging
 [whatsapp]: https://play.google.com/store/apps/details?id=com.whatsapp
 [beeper]: https://play.google.com/store/apps/details?id=com.beeper.android
 [gmail]: https://play.google.com/store/apps/details?id=com.google.android.gm
@@ -237,3 +271,17 @@ both so much for giving me enough courage to do this.
 [grapheneos]: https://grapheneos.org/
 [pixel-ai-features]: https://store.google.com/au/magazine/introducing-pixel-8a
 [volte]: https://computingforgeeks.com/best-linux-phone/
+[htc]: https://mobilni-telefony.heureka.cz/htc-desire-z
+[web-installer]: https://grapheneos.org/install/web
+[cli-install]: https://grapheneos.org/install/cli
+[zen]: https://zen-browser.app/
+[idos]: https://play.google.com/store/apps/details?id=cz.mafra.jizdnirady
+[hue]: https://play.google.com/store/apps/details?id=com.philips.lighting.hue2
+[github]: https://play.google.com/store/apps/details?id=com.github.android
+[aurora-store]: https://f-droid.org/packages/com.aurora.store/
+[edoklady]: https://play.google.com/store/apps/details?id=cz.gov.edoklady
+[foodora]: https://play.google.com/store/apps/details?id=cz.ulikeit.damejidlo
+[ugreen-nas]: https://play.google.com/store/apps/details?id=com.ugreen.pro
+[airbnb]: https://play.google.com/store/apps/details?id=com.airbnb.android
+[google-photos]: https://play.google.com/store/search?q=google%20photos
+[marshall]: https://play.google.com/store/apps/details?id=com.zoundindustries.marshallbt
