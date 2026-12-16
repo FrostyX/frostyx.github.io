@@ -179,7 +179,7 @@ all operating systems that are not certified (read
 [don't have a contractual agreement with Google][google-certified]).
 
 Currently, the only real alternative is [Curve Pay][curve]. It works fine, which
-I am grateful for, but inexplicably, I don't like it that much and am keeping an
+I am grateful for, but inexplicably, I don't like it that much, and am keeping an
 eye out for [Walt][walt].
 
 According to online discussions, NFC payments seem to work for some people, but
@@ -189,11 +189,11 @@ does nothing. I am still not sure if this is a mistake on my side, a missing
 feature in GrapheneOS, or a regional problem (Czech Republic with a VISA from
 Česká spořitelna).
 
-Either way, I worked around this limitation by ordering a [TAPSTER ring][ring] to
-pay without needing my phone at all (or without the actual VISA card). It works
-perfectly, except for the fact that I am too stupid to measure my fingers
-properly. Another alternative may be [Garmin Pay][garmin-pay] if you like
-wearing watches.
+Either way, I worked around this limitation by ordering a [TAPSTER ring][ring]
+to pay without needing my phone at all (or without needing the actual VISA
+card). It works perfectly, except for the fact that I am too stupid to measure
+my fingers properly. Another alternative may be [Garmin Pay][garmin-pay] if you
+like wearing watches.
 
 
 ### Strava
@@ -213,7 +213,7 @@ I will update the article once I buy something and have a real-life experience.
 
 ## See also
 
-A blog post
+The blog post
 [GrapheneOS: Android pro lehce paranoidní uživatele][sesivany-blogpost] (in
 Czech) from [Jiří Eischmann][jiri-eischmann] and the
 [GrapheneOS Install Guide - Google Pixel - De-Google that device!][youtube-install]
